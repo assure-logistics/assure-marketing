@@ -50,7 +50,7 @@ export default function Footer() {
               Assure Tour LLC DBA Assure Logistics Services. Moving freight reliably across North America. Your cargo, our commitment.
             </p>
             <div className="mt-4 space-y-1 text-xs text-slate-600">
-              <p>+1 (925) 580-8156</p>
+              <p>+1 (833) 966-2251</p>
               <p>4164 Powell Way Unit 101</p>
               <p>Corona, CA 92883</p>
             </div>

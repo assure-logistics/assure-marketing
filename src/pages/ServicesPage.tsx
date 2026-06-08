@@ -78,10 +78,10 @@ export default function ServicesPage() {
                 Request a Quote
               </a>
               <a
-                href="tel:+19255808156"
+                href="tel:+18339662251"
                 className="rounded-md border border-white/20 px-8 py-3 text-sm font-semibold text-white hover:border-white/40 hover:bg-white/5 transition-colors"
               >
-                Call +1 (925) 580-8156
+                Call +1 (833) 966-2251
               </a>
             </div>
           </div>

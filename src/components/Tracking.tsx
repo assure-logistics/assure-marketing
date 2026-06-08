@@ -36,7 +36,7 @@ function statusLabel(s: string) {
 }
 
 const COMPANY_DETAILS = [
-  { icon: Phone, label: "Call Us", value: "+1 (925) 580-8156", href: "tel:+19255808156" },
+  { icon: Phone, label: "Call Us", value: "+1 (833) 966-2251", href: "tel:+18339662251" },
   { icon: Mail, label: "Email", value: "info@assurelogisticsservices.com", href: "mailto:info@assurelogisticsservices.com" },
   { icon: MapPin, label: "Address", value: "4164 Powell Way Unit 101, Corona, CA 92883", href: null },
 ];
@@ -54,7 +54,7 @@ export default function Tracking() {
     if (!query.trim()) return;
 
     if (!apiBase) {
-      setError("Live tracking is not available on this site. To track your shipment, call us at +1 (925) 580-8156 or email info@assurelogisticsservices.com.");
+      setError("Live tracking is not available on this site. To track your shipment, call us at +1 (833) 966-2251 or email info@assurelogisticsservices.com.");
       return;
     }
 
@@ -178,7 +178,7 @@ export default function Tracking() {
                 <h3 className="text-base font-semibold text-white">Assure Logistics Services</h3>
               </div>
               <p className="mt-1 text-xs text-slate-400">
-                Assure Tour LLC (DBA) · Pawan Sobti, Sole Member
+                Assure Tour LLC (DBA)
               </p>
 
               <div className="mt-5 space-y-4">

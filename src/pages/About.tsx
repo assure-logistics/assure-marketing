@@ -51,11 +51,11 @@ export default function About() {
             <p className="mt-4 text-lg text-slate-300 leading-relaxed">
               Assure Tour LLC, doing business as{" "}
               <strong className="text-amber-400">Assure Logistics Services</strong>, is a
-              California-based freight brokerage founded by Pawan Sobti. We connect shippers
+              California-based freight brokerage. We connect shippers
               with trusted carriers to move cargo reliably, transparently, and on time.
             </p>
             <p className="mt-3 text-sm text-slate-400">
-              4164 Powell Way Unit 101, Corona, CA 92883 &nbsp;·&nbsp; +1 (925) 580-8156
+              4164 Powell Way Unit 101, Corona, CA 92883 &nbsp;·&nbsp; +1 (833) 966-2251
             </p>
           </div>
         </section>

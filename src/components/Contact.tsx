@@ -19,7 +19,7 @@ type FormState = {
 const INITIAL: FormState = { name: "", email: "", company: "", subject: "", message: "" };
 
 const contactInfo = [
-  { icon: Phone, label: "Phone", value: "+1 (925) 580-8156" },
+  { icon: Phone, label: "Phone", value: "+1 (833) 966-2251" },
   { icon: Mail, label: "Email", value: "info@assurelogisticsservices.com" },
   { icon: MapPin, label: "Address", value: "4164 Powell Way Unit 101, Corona, CA 92883" },
 ];
@@ -41,7 +41,7 @@ export default function Contact() {
     if (!form.name || !form.email || !form.message) return;
 
     if (!SERVICE_ID || !TEMPLATE_ID || !PUBLIC_KEY) {
-      setError("Email service is not configured yet. Please call us directly at +1 (925) 580-8156.");
+      setError("Email service is not configured yet. Please call us directly at +1 (833) 966-2251.");
       return;
     }
 
@@ -93,7 +93,6 @@ export default function Contact() {
             <div className="rounded-xl border bg-muted/40 p-5 mt-4">
               <p className="text-sm font-semibold text-foreground">Assure Tour LLC</p>
               <p className="text-xs text-muted-foreground mt-1">DBA Assure Logistics Services</p>
-              <p className="text-xs text-muted-foreground mt-1">Pawan Sobti — Sole Member</p>
               <div className="mt-3 border-t pt-3 space-y-1 text-xs text-muted-foreground">
                 <p className="font-medium text-foreground">Hours of Operation</p>
                 <p>Mon – Fri: 7:00 AM – 7:00 PM PST</p>
