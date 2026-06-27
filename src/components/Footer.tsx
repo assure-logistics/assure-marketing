@@ -1,5 +1,4 @@
 import { Link } from "wouter";
-import { Activity } from "lucide-react";
 
 const sections = [
   {
@@ -39,9 +38,11 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-4">
           <div>
             <Link href="/" className="flex items-center gap-2.5">
-              <div className="flex h-8 w-8 items-center justify-center rounded-md bg-amber-400">
-                <Activity className="h-5 w-5 text-[#0f1b2d]" />
-              </div>
+              <img
+                src="/logo.png"
+                alt="Assure Logistics Services"
+                className="h-10 w-10 rounded-full object-cover"
+              />
               <span className="text-base font-bold tracking-tight text-white">
                 Assure <span className="text-amber-400">Logistics</span>
               </span>

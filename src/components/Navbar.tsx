@@ -1,9 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
-import { Activity, Menu, X } from "lucide-react";
-import { Button } from "@/components/ui/button";
-
-const BASE = import.meta.env.BASE_URL.replace(/\/$/, "");
+import { Menu, X } from "lucide-react";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -19,9 +16,11 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 w-full border-b border-white/10 bg-[#0f1b2d]/95 backdrop-blur supports-[backdrop-filter]:bg-[#0f1b2d]/80">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" className="flex items-center gap-2.5 shrink-0">
-          <div className="flex h-8 w-8 items-center justify-center rounded-md bg-amber-400">
-            <Activity className="h-5 w-5 text-[#0f1b2d]" />
-          </div>
+          <img
+            src="/logo.png"
+            alt="Assure Logistics Services"
+            className="h-10 w-10 rounded-full object-cover"
+          />
           <span className="text-lg font-bold tracking-tight text-white">
             Assure <span className="text-amber-400">Logistics</span>
           </span>
@@ -51,7 +50,7 @@ export default function Navbar() {
             Get a Quote
           </a>
           <a
-            href={`${BASE.replace("/marketing", "")}/`}
+            href="/#tracking"
             className="rounded-md bg-amber-400 px-4 py-2 text-sm font-semibold text-[#0f1b2d] hover:bg-amber-300 transition-colors"
           >
             Track Shipment
