@@ -37,13 +37,13 @@ const photos = [
 const videos = [
   {
     poster: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=900&q=80&auto=format&fit=crop",
-    src: "https://videos.pexels.com/video-files/2053855/2053855-hd_1920_1080_30fps.mp4",
+    src: "https://assets.mixkit.co/videos/preview/mixkit-truck-driving-on-a-highway-34798-large.mp4",
     label: "Truck in Motion",
     desc: "Our carriers keep your freight moving 24/7 across all 48 contiguous states.",
   },
   {
     poster: "https://images.unsplash.com/photo-1553413077-190dd305871c?w=900&q=80&auto=format&fit=crop",
-    src: "https://videos.pexels.com/video-files/4062690/4062690-hd_1280_720_25fps.mp4",
+    src: "https://assets.mixkit.co/videos/preview/mixkit-worker-moving-packages-in-warehouse-5437-large.mp4",
     label: "Warehouse Operations",
     desc: "State-of-the-art facilities for short and long-term freight storage and distribution.",
   },

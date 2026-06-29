@@ -1,16 +1,28 @@
 import { Link } from "wouter";
-import { ArrowRight, Shield, Clock, Truck, FileCheck } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
-const serviceCards = [
-  { icon: Truck, title: "Full & Partial Truckload", desc: "FTL and LTL freight across all 48 contiguous states." },
-  { icon: Shield, title: "Cargo Insurance", desc: "End-to-end coverage on every shipment we move." },
-  { icon: Clock, title: "Real-Time Tracking", desc: "Live visibility on your freight from pickup to delivery." },
-  { icon: FileCheck, title: "Compliance & Docs", desc: "BOL, POD, and freight documentation handled for you." },
+const vehicleImages = [
+  {
+    src: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=700&q=80&auto=format&fit=crop",
+    alt: "Fleet of semi-trucks ready for dispatch",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=700&q=80&auto=format&fit=crop",
+    alt: "Semi-truck driving on the open highway",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=700&q=80&auto=format&fit=crop",
+    alt: "Heavy freight truck on a mountain road",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1508847154043-be5407fcaa5a?w=700&q=80&auto=format&fit=crop",
+    alt: "Cargo van for last-mile delivery",
+  },
 ];
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden bg-[#0f1b2d] py-20 sm:py-28">
+    <section className="relative overflow-hidden bg-[#0f1b2d] pt-20 pb-16 sm:pt-32 sm:pb-24">
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_60%_-20%,rgba(251,191,36,0.15),transparent_60%)]"
@@ -38,7 +50,7 @@ export default function Hero() {
               with transparent pricing, real-time tracking, and dedicated support on every load.
             </p>
 
-            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
                 href="#contact"
                 className="flex items-center justify-center gap-2 rounded-md bg-amber-400 px-6 py-3 text-sm font-semibold text-[#0f1b2d] hover:bg-amber-300 transition-colors"
@@ -52,19 +64,32 @@ export default function Hero() {
                 Our Services
               </Link>
             </div>
+
+            <div className="mt-10 flex items-center gap-8 border-t border-white/10 pt-8">
+              {[
+                { value: "48", label: "States Covered" },
+                { value: "99%", label: "On-Time Rate" },
+                { value: "24/7", label: "Support Line" },
+              ].map(({ value, label }) => (
+                <div key={label}>
+                  <p className="text-2xl font-extrabold text-amber-400">{value}</p>
+                  <p className="text-xs text-slate-400 mt-0.5">{label}</p>
+                </div>
+              ))}
+            </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-4">
-            {serviceCards.map(({ icon: Icon, title, desc }) => (
+          <div className="grid grid-cols-2 gap-3">
+            {vehicleImages.map((img, i) => (
               <div
-                key={title}
-                className="rounded-xl border border-white/10 bg-white/5 p-5 backdrop-blur"
+                key={i}
+                className="overflow-hidden rounded-xl border border-white/10"
               >
-                <div className="mb-3 flex h-9 w-9 items-center justify-center rounded-lg bg-amber-400/10 border border-amber-400/20">
-                  <Icon className="h-5 w-5 text-amber-400" />
-                </div>
-                <p className="text-sm font-semibold text-white">{title}</p>
-                <p className="mt-1 text-xs text-slate-400 leading-relaxed">{desc}</p>
+                <img
+                  src={img.src}
+                  alt={img.alt}
+                  className="h-44 w-full object-cover transition-transform duration-500 hover:scale-105"
+                />
               </div>
             ))}
           </div>

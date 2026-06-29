@@ -18,7 +18,7 @@ const services = [
     title: "Less-Than-Truckload (LTL)",
     description:
       "Cost-effective shared shipping for smaller freight. Pay only for the space you use while benefiting from our optimized multi-stop carrier network.",
-    image: "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=800&q=80&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1586528116022-aee6d63e68fb?w=800&q=80&auto=format&fit=crop",
     color: "text-amber-400",
     bg: "bg-amber-400/10 border-amber-400/20",
   },
@@ -27,7 +27,7 @@ const services = [
     title: "International Freight",
     description:
       "Seamless cross-border logistics including customs brokerage, documentation, and compliance support for imports and exports worldwide.",
-    image: "https://images.unsplash.com/photo-1471014304325-7bd0a56a38a7?w=800&q=80&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=800&q=80&auto=format&fit=crop",
     color: "text-emerald-400",
     bg: "bg-emerald-400/10 border-emerald-400/20",
   },
