@@ -1,32 +1,35 @@
 import { Link } from "wouter";
+import { MapPin, Phone, Mail } from "lucide-react";
+
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, "");
+const LOGO_URL = `${BASE}/logo.png`;
 
 const sections = [
   {
-    title: "Services",
+    title: "Platform",
     links: [
-      { label: "Full Truckload (FTL)", href: "/services" },
-      { label: "Less-Than-Truckload (LTL)", href: "/services" },
-      { label: "International Freight", href: "/services" },
-      { label: "Warehousing & Distribution", href: "/services" },
-      { label: "Expedited Shipping", href: "/services" },
+      { label: "Cloud Platform", href: `${BASE}/#platform`, isAnchor: true },
+      { label: "Track Shipment", href: `${BASE}/#tracking`, isAnchor: true },
+      { label: "Get a Quote", href: `${BASE}/#contact`, isAnchor: true },
+      { label: "About Us", href: "/about", isAnchor: false },
     ],
   },
   {
-    title: "Company",
+    title: "Freight Services",
     links: [
-      { label: "About Us", href: "/about" },
-      { label: "Our Team", href: "/about" },
-      { label: "Careers", href: "/about" },
-      { label: "Contact", href: "/#contact" },
+      { label: "Full Truckload (FTL)", href: "/services", isAnchor: false },
+      { label: "Less-Than-Truckload (LTL)", href: "/services", isAnchor: false },
+      { label: "International Freight", href: "/services", isAnchor: false },
+      { label: "Warehousing & Cargo Insurance", href: "/services", isAnchor: false },
     ],
   },
   {
-    title: "Resources",
+    title: "Company & Legal",
     links: [
-      { label: "Track Shipment", href: "/#tracking" },
-      { label: "Get a Quote", href: "/#contact" },
-      { label: "Freight Insurance", href: "/services" },
-      { label: "Industry Insights", href: "/about" },
+      { label: "About Us", href: "/about", isAnchor: false },
+      { label: "Privacy Policy", href: "/privacy-policy", isAnchor: false },
+      { label: "Terms and Conditions", href: "/terms", isAnchor: false },
+      { label: "Cookie Policy", href: "/cookie-policy", isAnchor: false },
     ],
   },
 ];
@@ -34,41 +37,65 @@ const sections = [
 export default function Footer() {
   return (
     <footer className="bg-[#0a1422] border-t border-white/10">
-      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-4">
           <div>
             <Link href="/" className="flex items-center gap-2.5">
               <img
-                src="/logo.png"
-                alt="Assure Logistics Services"
-                className="h-10 w-10 rounded-full object-cover"
+                src={LOGO_URL}
+                alt="Assure Logistics Services logo"
+                className="h-9 w-9 rounded-full object-contain bg-white p-0.5 ring-1 ring-white/20"
               />
               <span className="text-base font-bold tracking-tight text-white">
                 Assure <span className="text-amber-400">Logistics</span>
               </span>
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-slate-400">
-              Assure Tour LLC DBA Assure Logistics Services. Moving freight reliably across North America. Your cargo, our commitment.
+              Assure LLC DBA Assure Logistics Services. Cloud freight operations software and nationwide brokerage.
             </p>
-            <div className="mt-4 space-y-1 text-xs text-slate-600">
-              <p>+1 (833) 966-2251</p>
-              <p>4164 Powell Way Unit 101</p>
-              <p>Corona, CA 92883</p>
-            </div>
+            <address className="mt-5 not-italic space-y-2 text-xs text-slate-400">
+              <p className="flex items-start gap-2">
+                <MapPin className="h-3.5 w-3.5 mt-0.5 text-amber-400 shrink-0" />
+                <span>212 N 2nd St Ste 100, Richmond, KY 40475</span>
+              </p>
+              <p className="flex items-center gap-2">
+                <Phone className="h-3.5 w-3.5 text-amber-400 shrink-0" />
+                <a href="tel:+18339662251" className="hover:text-white transition-colors">
+                  +1 (833) 966-2251
+                </a>
+              </p>
+              <p className="flex items-center gap-2">
+                <Mail className="h-3.5 w-3.5 text-amber-400 shrink-0" />
+                <a href="mailto:info@assurelogisticsservices.com" className="hover:text-white transition-colors">
+                  info@assurelogisticsservices.com
+                </a>
+              </p>
+            </address>
           </div>
 
           {sections.map((sec) => (
             <div key={sec.title}>
-              <p className="text-xs font-semibold uppercase tracking-widest text-slate-400">{sec.title}</p>
+              <p className="text-xs font-semibold uppercase tracking-widest text-slate-300">
+                {sec.title}
+              </p>
               <ul className="mt-4 space-y-2.5">
                 {sec.links.map((link) => (
                   <li key={link.label}>
-                    <Link
-                      href={link.href}
-                      className="text-sm text-slate-500 hover:text-slate-300 transition-colors"
-                    >
-                      {link.label}
-                    </Link>
+                    {link.isAnchor ? (
+                      <a
+                        href={link.href}
+                        className="text-sm text-slate-400 hover:text-white transition-colors"
+                      >
+                        {link.label}
+                      </a>
+                    ) : (
+                      <Link
+                        href={link.href}
+                        className="text-sm text-slate-400 hover:text-white transition-colors"
+                      >
+                        {link.label}
+                      </Link>
+                    )}
                   </li>
                 ))}
               </ul>
@@ -76,12 +103,20 @@ export default function Footer() {
           ))}
         </div>
 
-        <div className="mt-10 border-t border-white/10 pt-6 flex flex-col items-center justify-between gap-3 sm:flex-row">
-          <p className="text-xs text-slate-600">© {new Date().getFullYear()} Assure Tour LLC DBA Assure Logistics Services. All rights reserved.</p>
-          <div className="flex gap-4 text-xs text-slate-600">
-            <a href="#" className="hover:text-slate-400 transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-slate-400 transition-colors">Terms of Service</a>
-            <a href="#" className="hover:text-slate-400 transition-colors">Cookie Policy</a>
+        <div className="mt-12 border-t border-white/10 pt-6 flex flex-col items-center justify-between gap-3 sm:flex-row">
+          <p className="text-xs text-slate-500">
+            © {new Date().getFullYear()} Assure LLC DBA Assure Logistics Services. All rights reserved.
+          </p>
+          <div className="flex flex-wrap gap-5 text-xs text-slate-400">
+            <Link href="/privacy-policy" className="hover:text-white transition-colors">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="hover:text-white transition-colors">
+              Terms and Conditions
+            </Link>
+            <Link href="/cookie-policy" className="hover:text-white transition-colors">
+              Cookie Policy
+            </Link>
           </div>
         </div>
       </div>

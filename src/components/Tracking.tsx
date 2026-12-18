@@ -38,7 +38,7 @@ function statusLabel(s: string) {
 const COMPANY_DETAILS = [
   { icon: Phone, label: "Call Us", value: "+1 (833) 966-2251", href: "tel:+18339662251" },
   { icon: Mail, label: "Email", value: "info@assurelogisticsservices.com", href: "mailto:info@assurelogisticsservices.com" },
-  { icon: MapPin, label: "Address", value: "4164 Powell Way Unit 101, Corona, CA 92883", href: null },
+  { icon: MapPin, label: "Address", value: "212 N 2nd St Ste 100, Richmond, KY 40475", href: null },
 ];
 
 export default function Tracking() {
@@ -178,7 +178,7 @@ export default function Tracking() {
                 <h3 className="text-base font-semibold text-white">Assure Logistics Services</h3>
               </div>
               <p className="mt-1 text-xs text-slate-400">
-                Assure Tour LLC (DBA)
+                Assure LLC (DBA)
               </p>
 
               <div className="mt-5 space-y-4">

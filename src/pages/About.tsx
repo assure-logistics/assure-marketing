@@ -1,113 +1,112 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { ArrowRight, Shield, Users, Globe2, Clock } from "lucide-react";
-import { Link } from "wouter";
+import Contact from "@/components/Contact";
+import { Handshake, Shield, PhoneCall, TrendingUp } from "lucide-react";
 
 const values = [
   {
+    icon: Handshake,
+    title: "Honest Partnerships",
+    desc: "We build long-term relationships with both shippers and carriers through transparency, fair pricing, and clear communication on every load.",
+  },
+  {
     icon: Shield,
-    title: "Reliability",
-    desc: "Every load is treated with the same care and urgency. We deliver what we promise — on time, every time.",
+    title: "Accountability",
+    desc: "We take ownership of every shipment we coordinate — from booking to final delivery — and proactively communicate any changes along the way.",
   },
   {
-    icon: Users,
-    title: "Partnership",
-    desc: "We build long-term relationships with shippers and carriers alike, creating a network built on trust.",
+    icon: PhoneCall,
+    title: "Dedicated Support",
+    desc: "You'll always reach a real person. Our team is available to answer questions, resolve issues, and keep your freight moving without delays.",
   },
   {
-    icon: Globe2,
-    title: "Reach",
-    desc: "Coast-to-coast coverage across all 48 contiguous states with a vetted carrier network.",
+    icon: TrendingUp,
+    title: "Continuous Improvement",
+    desc: "As a growing company, we're committed to constantly improving our carrier network, technology, and service standards for every client.",
   },
-  {
-    icon: Clock,
-    title: "Responsiveness",
-    desc: "Our team is available 6 days a week with an emergency line on Sundays — because freight doesn't sleep.",
-  },
+];
+
+const commitments = [
+  { label: "Transparent Pricing", desc: "No hidden fees. You see exactly what you pay before we book." },
+  { label: "Nationwide Coverage", desc: "We move freight across all 48 contiguous U.S. states." },
+  { label: "Vetted Carriers", desc: "Every carrier in our network is licensed, insured, and MC-authorized." },
+  { label: "Fast Quotes", desc: "Receive a custom freight quote within hours, not days." },
+  { label: "Real-Time Tracking", desc: "Stay informed with live shipment visibility at every step." },
+  { label: "Same-Day Booking", desc: "Ready loads dispatched same day when capacity is available." },
 ];
 
 export default function About() {
   return (
-    <>
+    <div className="min-h-screen">
       <Navbar />
       <main>
-        <section className="relative overflow-hidden bg-[#0f1b2d] py-20 sm:py-28">
-          <div
-            aria-hidden
-            className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_60%_-20%,rgba(251,191,36,0.12),transparent_60%)]"
-          />
-          <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="max-w-2xl">
-              <span className="inline-flex items-center rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-amber-400">
-                About Us
-              </span>
-              <h1 className="mt-4 text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">
-                California-Based.
-                <br />
-                <span className="text-amber-400">Nationally Trusted.</span>
-              </h1>
-              <p className="mt-5 text-lg leading-relaxed text-slate-300">
-                Assure Tour LLC (DBA Assure Logistics Services) is a licensed freight brokerage headquartered in Corona, California. We connect shippers with dependable carriers to move goods safely and efficiently across the United States.
-              </p>
-              <Link
-                href="/#contact"
-                className="mt-8 inline-flex items-center gap-2 rounded-md bg-amber-400 px-6 py-3 text-sm font-semibold text-[#0f1b2d] hover:bg-amber-300 transition-colors"
-              >
-                Work with Us <ArrowRight className="h-4 w-4" />
-              </Link>
-            </div>
+        <section className="bg-[#0f1b2d] py-20">
+          <div className="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
+            <span className="inline-flex items-center rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-amber-400">
+              About Us
+            </span>
+            <h1 className="mt-3 text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
+              Built on a Promise to Deliver
+            </h1>
+            <p className="mt-4 text-lg text-slate-300 leading-relaxed">
+              Assure LLC, doing business as{" "}
+              <strong className="text-amber-400">Assure Logistics Services</strong>, is a
+              Kentucky-based freight brokerage and logistics platform. We connect shippers
+              with trusted carriers to move cargo reliably, transparently, and on time.
+            </p>
+            <p className="mt-3 text-sm text-slate-400">
+              212 N 2nd St Ste 100, Richmond, KY 40475 &nbsp;·&nbsp; +1 (833) 966-2251
+            </p>
           </div>
         </section>
 
         <section className="py-20 bg-background">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
-              <span className="inline-flex items-center rounded-full border border-amber-400/30 bg-amber-50 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-amber-700">
-                Our Values
-              </span>
-              <h2 className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl text-foreground">
-                What Drives Us
-              </h2>
+              <h2 className="text-3xl font-extrabold tracking-tight sm:text-4xl text-foreground">Our Values</h2>
+              <p className="mt-3 text-muted-foreground">The principles that guide every decision we make.</p>
             </div>
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-              {values.map((v) => (
-                <div key={v.title} className="rounded-xl border bg-card p-6 shadow-sm">
-                  <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-amber-50 border border-amber-200">
-                    <v.icon className="h-5 w-5 text-amber-700" />
+              {values.map(({ icon: Icon, title, desc }) => (
+                <div key={title} className="rounded-xl border bg-card p-6 text-center hover:shadow-md transition-shadow">
+                  <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-amber-50 border border-amber-200">
+                    <Icon className="h-6 w-6 text-amber-700" />
                   </div>
-                  <h3 className="font-semibold text-foreground">{v.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{v.desc}</p>
+                  <h3 className="font-semibold text-foreground">{title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{desc}</p>
                 </div>
               ))}
             </div>
           </div>
         </section>
 
-        <section className="py-20 bg-[#0f1b2d]">
+        <section className="py-20 bg-muted/40">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="overflow-hidden rounded-2xl border border-white/10">
-              <img
-                src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1400&q=80&auto=format&fit=crop"
-                alt="Semi truck on a California highway at sunset"
-                className="h-72 w-full object-cover"
-              />
+            <div className="mx-auto max-w-2xl text-center mb-12">
+              <h2 className="text-3xl font-extrabold tracking-tight sm:text-4xl text-foreground">
+                What We Commit To
+              </h2>
+              <p className="mt-3 text-muted-foreground">
+                Every client — big or small — gets the same standard of service.
+              </p>
             </div>
-            <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3 text-center">
-              {[
-                { stat: "48", label: "States Covered" },
-                { stat: "10,000+", label: "Loads Moved" },
-                { stat: "99%", label: "On-Time Rate" },
-              ].map(({ stat, label }) => (
-                <div key={label}>
-                  <p className="text-4xl font-extrabold text-amber-400">{stat}</p>
-                  <p className="mt-1 text-sm font-medium text-slate-300">{label}</p>
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {commitments.map((c) => (
+                <div key={c.label} className="rounded-xl border bg-card p-5 flex gap-4 items-start">
+                  <div className="mt-0.5 h-2 w-2 rounded-full bg-amber-400 shrink-0" />
+                  <div>
+                    <p className="text-sm font-semibold text-foreground">{c.label}</p>
+                    <p className="mt-1 text-xs text-muted-foreground leading-relaxed">{c.desc}</p>
+                  </div>
                 </div>
               ))}
             </div>
           </div>
         </section>
+
+        <Contact />
       </main>
       <Footer />
-    </>
+    </div>
   );
 }

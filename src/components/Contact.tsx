@@ -21,7 +21,7 @@ const INITIAL: FormState = { name: "", email: "", company: "", subject: "", mess
 const contactInfo = [
   { icon: Phone, label: "Phone", value: "+1 (833) 966-2251" },
   { icon: Mail, label: "Email", value: "info@assurelogisticsservices.com" },
-  { icon: MapPin, label: "Address", value: "4164 Powell Way Unit 101, Corona, CA 92883" },
+  { icon: MapPin, label: "Address", value: "212 N 2nd St Ste 100, Richmond, KY 40475" },
 ];
 
 export default function Contact() {
@@ -91,7 +91,7 @@ export default function Contact() {
             ))}
 
             <div className="rounded-xl border bg-muted/40 p-5 mt-4">
-              <p className="text-sm font-semibold text-foreground">Assure Tour LLC</p>
+              <p className="text-sm font-semibold text-foreground">Assure LLC</p>
               <p className="text-xs text-muted-foreground mt-1">DBA Assure Logistics Services</p>
               <div className="mt-3 border-t pt-3 space-y-1 text-xs text-muted-foreground">
                 <p className="font-medium text-foreground">Hours of Operation</p>

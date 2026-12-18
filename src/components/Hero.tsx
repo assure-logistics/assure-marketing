@@ -1,7 +1,7 @@
 import { Link } from "wouter";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, MapPin } from "lucide-react";
 
-const vehicleImages = [
+const heroPhotos = [
   {
     src: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=700&q=80&auto=format&fit=crop",
     alt: "Fleet of semi-trucks ready for dispatch",
@@ -15,14 +15,14 @@ const vehicleImages = [
     alt: "Heavy freight truck on a mountain road",
   },
   {
-    src: "https://images.unsplash.com/photo-1508847154043-be5407fcaa5a?w=700&q=80&auto=format&fit=crop",
-    alt: "Cargo van for last-mile delivery",
+    src: "https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=700&q=80&auto=format&fit=crop",
+    alt: "Cargo containers and port freight operations",
   },
 ];
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden bg-[#0f1b2d] pt-20 pb-16 sm:pt-32 sm:pb-24">
+    <section className="relative overflow-hidden bg-[#0f1b2d] py-20 sm:py-28">
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_60%_-20%,rgba(251,191,36,0.15),transparent_60%)]"
@@ -36,7 +36,7 @@ export default function Hero() {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
           <div className="max-w-xl">
             <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 text-xs font-semibold text-amber-400 uppercase tracking-widest">
-              California-Based Freight Brokerage
+              Cloud Freight &amp; Logistics SaaS Platform
             </div>
 
             <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
@@ -53,42 +53,34 @@ export default function Hero() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
                 href="#contact"
-                className="flex items-center justify-center gap-2 rounded-md bg-amber-400 px-6 py-3 text-sm font-semibold text-[#0f1b2d] hover:bg-amber-300 transition-colors"
+                className="flex items-center justify-center gap-2 rounded-lg bg-amber-400 px-6 py-3.5 text-sm font-semibold text-[#0f1b2d] hover:bg-amber-300 transition-colors"
               >
                 Get a Free Quote <ArrowRight className="h-4 w-4" />
               </a>
               <Link
                 href="/services"
-                className="flex items-center justify-center gap-2 rounded-md border border-white/20 px-6 py-3 text-sm font-semibold text-white hover:border-white/40 hover:bg-white/5 transition-colors"
+                className="flex items-center justify-center gap-2 rounded-lg border border-white/20 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white hover:border-white/40 hover:bg-white/10 transition-colors"
               >
                 Our Services
               </Link>
             </div>
 
-            <div className="mt-10 flex items-center gap-8 border-t border-white/10 pt-8">
-              {[
-                { value: "48", label: "States Covered" },
-                { value: "99%", label: "On-Time Rate" },
-                { value: "24/7", label: "Support Line" },
-              ].map(({ value, label }) => (
-                <div key={label}>
-                  <p className="text-2xl font-extrabold text-amber-400">{value}</p>
-                  <p className="text-xs text-slate-400 mt-0.5">{label}</p>
-                </div>
-              ))}
+            <div className="mt-8 flex items-center gap-2 border-t border-white/10 pt-6 text-xs text-slate-400">
+              <MapPin className="h-4 w-4 text-amber-400 shrink-0" />
+              <span>Assure LLC DBA Assure Logistics Services · Richmond, KY</span>
             </div>
           </div>
 
           <div className="grid grid-cols-2 gap-3">
-            {vehicleImages.map((img, i) => (
+            {heroPhotos.map((photo) => (
               <div
-                key={i}
-                className="overflow-hidden rounded-xl border border-white/10"
+                key={photo.alt}
+                className="overflow-hidden rounded-xl border border-white/10 bg-white/5"
               >
                 <img
-                  src={img.src}
-                  alt={img.alt}
-                  className="h-44 w-full object-cover transition-transform duration-500 hover:scale-105"
+                  src={photo.src}
+                  alt={photo.alt}
+                  className="h-44 w-full object-cover transition-transform duration-500 hover:scale-105 sm:h-48"
                 />
               </div>
             ))}
